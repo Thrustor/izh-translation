@@ -14,3 +14,7 @@ Divpusējs (angļu / latviešu) vietnes integrative-zahnheilkunde.de tulkojums, 
 - Zahnärztliche Hypnose — [EN](en/willkommen/zahnaerztliche-hypnose.html) · [LV](lv/willkommen/zahnaerztliche-hypnose.html) (LV: German original until the translation is ready)
 - Therapie mit Ozon und Rizolen — [EN](en/willkommen/therapie-mit-ozon-und-rizolen.html) · [LV](lv/willkommen/therapie-mit-ozon-und-rizolen.html) (LV: German original until the translation is ready)
 - Mundakupunktur — [EN](en/willkommen/mundakupunktur.html) · [LV](lv/willkommen/mundakupunktur.html) (LV: German original until the translation is ready)
+- Zahnersatz — [EN](en/willkommen/zahnersatz.html) · [LV](lv/willkommen/zahnersatz.html) (LV: German original until the translation is ready)
+- Herddiagnostik und Herdtherapie — [EN](en/willkommen/herddiagnostik-und-herdtherapie.html) · [LV](lv/willkommen/herddiagnostik-und-herdtherapie.html) (LV: German original until the translation is ready)
+- Anthroposophische Zahnmedizin — [EN](en/willkommen/anthroposophische-zahnmedizin.html) · [LV](lv/willkommen/anthroposophische-zahnmedizin.html) (LV: German original until the translation is ready)
+- Sport-Zahnmedizin — [EN](en/sport-zahnmedizin.html) · [LV](lv/sport-zahnmedizin.html) (LV: German original until the translation is ready)
