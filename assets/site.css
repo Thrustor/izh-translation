@@ -2,3 +2,8 @@
 .izh-lang{position:fixed;top:8px;right:12px;z-index:2000;font:600 13px/1 'Jost',sans-serif;background:rgba(255,255,255,.85);padding:5px 9px;border-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,.15)}
 .izh-lang a{color:#888;text-decoration:none}.izh-lang a.active{color:#eb3e4a}.izh-lang span{color:#ccc;margin:0 4px}
 .gloss{color:#b3261e}
+.izh-welcome{max-width:52rem;margin:1.2rem 0 0;font:16px/1.5 'Jost',sans-serif}
+.izh-welcome .lead{font-weight:600}
+.izh-welcome .banner-note{color:#666;font-size:14px}
+.izh-lv-soon{max-width:52rem;margin:52px auto 0;padding:8px 14px;background:#f7f3f1;color:#5c3d3a;font:14px/1.45 'Jost',sans-serif;border-left:3px solid #b3261e}
+.izh-lv-soon-inline{font:14px/1.45 'Jost',sans-serif;color:#5c3d3a;margin:0 0 1rem}
